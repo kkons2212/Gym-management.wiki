@@ -1,5 +1,5 @@
 # Sơ đồ Use Case Tổng Quát
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f26e3ce7-636e-4d4c-a1af-29bc1ef3df03" alt="Sơ đồ Use Case Tổng Quát" width="800" />
+  <img src="https://github.com/user-attachments/assets/ed4d18a3-9994-4d0e-8752-2a8a88a752eb" alt="Sơ đồ Use Case Tổng Quát" style="max-width: 100%; height: auto;" />
 </p>
