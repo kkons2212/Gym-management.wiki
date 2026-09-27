@@ -1,5 +1,5 @@
 # Sơ đồ Phân rã Chức năng Nghiệp vụ (BFD)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/de0227ac-013b-417a-b1fc-4bb2182b5a39" alt="Block Definition Diagram" style="max-width: 100%; height: auto;" />
+  <img src="https://github.com/user-attachments/assets/fd8afd2b-0172-4e00-b7fc-7fa4fb75d472" alt="Sơ đồ Phân rã Chức năng Nghiệp vụ (BFD)" style="max-width: 100%; height: auto;" />
 </p>
